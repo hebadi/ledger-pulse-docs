@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shopify Payments Payout Reconciliation &amp; B2B Net-Terms AR Alternative (QBO / Xero) | LedgerPulse</title>
+  <meta
+    name="description"
+    content="Compare LedgerPulse for Shopify Payments payout reconciliation, SHA-256 duplicate protection, and B2B Net-15/30/60 AR aging. Balanced integer-cent QuickBooks Online and Xero journal CSVs starting at $49/mo."
+  />
+  <link rel="canonical" href="https://hebadi.github.io/ledger-pulse-docs/shopify-payout-reconciliation-alternative.html" />
+  <meta property="og:title" content="Shopify Payout Reconciliation &amp; B2B AR Alternative | LedgerPulse" />
+  <meta property="og:description" content="Balanced double-entry Shopify Payments journals + B2B Net-Terms AR aging buckets with zero penny drift. 14-day free trial via Shopify Billing API." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://hebadi.github.io/ledger-pulse-docs/shopify-payout-reconciliation-alternative.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does LedgerPulse prevent duplicate journal entries in QuickBooks Online or Xero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every reconciled Shopify Payments payout is stamped with a deterministic SHA-256 idempotency hash. Re-running a date window or re-importing a batch detects matching hashes automatically before export."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does LedgerPulse handle both DTC Shopify Payments payouts and B2B wholesale Net-30 invoices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. LedgerPulse reconciles live Shopify Payments payouts (gross sales, shipping, tax, fees, refunds, chargebacks) via Shopify Admin GraphQL AND tracks wholesale Net-15/30/60 AR aging buckets and DSO in one embedded app."
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="index.html">LedgerPulse: Payout &amp; B2B AR</a>
+      <div class="links">
+        <a href="index.html">Overview &amp; Pricing</a>
+        <a href="shopify-payout-reconciliation-alternative.html">Payout &amp; AR Guide</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="support.html">Support</a>
+      </div>
+    </nav>
+
+    <span class="badge">Shopify Payments GraphQL &middot; Zero Penny Drift &middot; 14-Day Free Trial</span>
+    <h1>Reconcile Shopify Payments Payouts &amp; Wholesale Net-Terms AR in One Clean Ledger.</h1>
+    <p>
+      Many Shopify accounting connectors either break on partial refunds/chargebacks, charge extra tiers for wholesale
+      AR aging, or auto-post messy unreviewed journal entries directly into QuickBooks Online and Xero.
+      <strong>LedgerPulse</strong> gives bookkeepers and controllers deterministic, integer-cent balanced previews first —
+      complete with SHA-256 duplicate protection and B2B Net-15/30/60 aging queues.
+    </p>
+
+    <h2>How LedgerPulse Compares</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Zero-Drift Integer-Cent Math</h3>
+        <p>Every payout journal enforces exact <code>Debits == Credits</code> in integer cents across gross sales, shipping, sales tax, processing fees, refunds, and chargebacks.</p>
+      </div>
+      <div class="card">
+        <h3>Dry-Run Before You Post</h3>
+        <p>Inspect every Chart of Accounts line and SHA-256 idempotency digest before exporting formula-safe CSVs for QuickBooks Online or Xero — zero surprise duplicate postings.</p>
+      </div>
+      <div class="card">
+        <h3>B2B Net-Terms AR Included</h3>
+        <p>Track Current, 1–30, 31–60, 61–90, and 90+ day wholesale receivables, DSO, and dry-run dunning queues alongside DTC payouts starting at $99/mo (Controller).</p>
+      </div>
+    </div>
+
+    <h2>10-Minute Month-End Close Workflow</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Step 1: Pull Live Payouts</h3>
+        <p>Connect inside Shopify Admin via expiring OAuth Token Exchange and load live Shopify Payments payouts directly from Shopify Admin GraphQL <code>v2026-01</code>.</p>
+      </div>
+      <div class="card">
+        <h3>Step 2: Verify SHA-256 &amp; Balance</h3>
+        <p>Confirm zero penny imbalance and zero duplicate hashes across the month's payout deposits, refunds, and fee adjustments.</p>
+      </div>
+      <div class="card">
+        <h3>Step 3: Export to QBO / Xero</h3>
+        <p>Download balanced QuickBooks Online or Xero journal CSVs and review overdue B2B Net-Terms invoices in the same close session.</p>
+      </div>
+    </div>
+
+    <h2>Self-Serve Pricing (Shopify Billing API)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Bookkeeper</h3>
+        <div class="price">$49<span style="font-size:15px;font-weight:400;color:var(--muted)">/mo</span></div>
+        <p>$490/yr · Up to 1,000 orders/mo · Payout reconciliation, SHA-256 idempotency, QBO &amp; Xero exports.</p>
+      </div>
+      <div class="card">
+        <h3>Controller</h3>
+        <div class="price">$99<span style="font-size:15px;font-weight:400;color:var(--muted)">/mo</span></div>
+        <p>$990/yr · Up to 5,000 orders/mo · Everything in Bookkeeper + B2B Net-Terms AR aging &amp; dunning queues.</p>
+      </div>
+      <div class="card">
+        <h3>Multi-Store / CPA</h3>
+        <div class="price">$199<span style="font-size:15px;font-weight:400;color:var(--muted)">/mo</span></div>
+        <p>$1,990/yr · Unlimited orders · Multi-currency variance flags &amp; custom Chart of Accounts mapping.</p>
+      </div>
+    </div>
+
+    <div class="notice">
+      <strong>Disclaimer &amp; Trademarks:</strong> LedgerPulse is accounting workflow software, not a CPA firm. Shopify, QuickBooks Online, and Xero are trademarks of their respective owners. ReplenishOps is an independent Shopify App Store developer.
+    </div>
+
+    <footer>
+      &copy; 2026 ReplenishOps &middot;
+      <a href="index.html">Home</a> &middot;
+      <a href="privacy.html">Privacy Policy</a> &middot;
+      <a href="terms.html">Terms of Service</a> &middot;
+      <a href="support.html">Support</a>
+    </footer>
+  </div>
+</body>
+</html>
