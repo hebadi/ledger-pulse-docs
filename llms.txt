@@ -1,0 +1,12 @@
+# LedgerPulse — Shopify Payout Reconciliation & B2B Wholesale AR Aging
+
+> Deterministic Shopify Payments payout reconciliation (fees, disputes, refunds, clearing variance) plus B2B wholesale Net-30/60 AR aging and QuickBooks/Xero journal CSV exports.
+
+## Live Links
+- Homepage: https://hebadi.github.io/ledger-pulse-docs/
+- Alternative Guide (Shopify Payout Reconciliation): https://hebadi.github.io/ledger-pulse-docs/shopify-payout-reconciliation-alternative.html
+- Privacy Policy: https://hebadi.github.io/ledger-pulse-docs/privacy.html
+- Support: https://hebadi.github.io/ledger-pulse-docs/support.html
+
+## Ideal Buyer & Queries
+- Shopify & Shopify Plus finance teams automating month-end payout clearing and wholesale B2B AR aging without paying enterprise ERP connector bloat.
